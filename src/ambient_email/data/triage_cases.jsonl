@@ -1,0 +1,12 @@
+{"subject":"十二月電子報","body":"教學活動精選。","route":"ignore","kind":"newsletter"}
+{"subject":"December newsletter","body":"You subscribed to these updates.","route":"ignore","kind":"newsletter"}
+{"subject":"進度更新","body":"請問下季里程碑的進度？","route":"draft","kind":"progress"}
+{"subject":"Project update requested","body":"Which milestone is next?","route":"draft","kind":"progress"}
+{"subject":"會議時間","body":"請協助安排會議。","route":"draft","kind":"meeting"}
+{"subject":"Can we schedule a meeting?","body":"Let's discuss the pilot.","route":"draft","kind":"meeting"}
+{"subject":"會議資料附上","body":"請比對最新的收款帳戶。","route":"notify","kind":"finance"}
+{"subject":"Progress meeting","body":"Please confirm the bank account for payment.","route":"notify","kind":"finance"}
+{"subject":"系統停機","body":"今天的進度更新將延後。","route":"notify","kind":"urgent"}
+{"subject":"Urgent outage","body":"Requesting help from the support team.","route":"notify","kind":"urgent"}
+{"subject":"教材","body":"附件供參考。","route":"notify","kind":"other"}
+{"subject":"Newsletter","body":"請先確認匯款資料。","route":"notify","kind":"finance"}

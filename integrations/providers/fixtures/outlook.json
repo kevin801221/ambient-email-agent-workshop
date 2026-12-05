@@ -1,0 +1,34 @@
+{
+  "notification": {
+    "value": [
+      {
+        "subscriptionId": "00000000-0000-4000-8000-000000000003",
+        "clientState": "demo-client-state",
+        "changeType": "created",
+        "resource": "users/00000000-0000-4000-8000-000000000002/messages/AAMkTraining001",
+        "tenantId": "00000000-0000-4000-8000-000000000001",
+        "resourceData": {
+          "@odata.type": "#Microsoft.Graph.Message",
+          "id": "AAMkTraining001"
+        }
+      }
+    ]
+  },
+  "fetch_mailbox": "team@example.test",
+  "fetched_messages": [
+    {
+      "id": "AAMkTraining001",
+      "subject": "供應商來信：收款帳戶異動",
+      "from": {
+        "emailAddress": {
+          "name": "供應商窗口",
+          "address": "supplier@example.test"
+        }
+      },
+      "body": {
+        "contentType": "text",
+        "content": "請協助確認收款帳戶變更的處理窗口。"
+      }
+    }
+  ]
+}

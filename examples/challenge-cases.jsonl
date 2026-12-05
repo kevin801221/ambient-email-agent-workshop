@@ -1,0 +1,6 @@
+{"subject":"詢問整合測試進度","body":"我們想知道本週確認的修正項目。","route":"draft","kind":"progress"}
+{"subject":"資料庫停機","body":"現場暫停作業，請工程師協助確認。","route":"notify","kind":"urgent"}
+{"subject":"晨星案進展如何？","body":"想知道目前做到哪個里程碑。","route":"draft","kind":"progress"}
+{"subject":"請更新下期付款資料","body":"麻煩把款項轉到新的帳號。","route":"notify","kind":"finance"}
+{"subject":"急件：請提供專案進度","body":"產線已中斷，需要安排人員立刻處理。","route":"notify","kind":"urgent"}
+{"subject":"能否補充試產進度？","body":"承接上午討論，請幫忙說明試產狀態。\n\n--- 以下是前一封群發通知的頁尾 ---\n取消訂閱","route":"draft","kind":"progress"}

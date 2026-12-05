@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ambient-email-agent-workshop"
+version = "0.1.0"
+description = "Offline, reviewable email-agent workshop with a synthetic inbox"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+ambient-email = "ambient_email.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+ambient_email = ["data/*.jsonl"]

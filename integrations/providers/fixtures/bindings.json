@@ -1,0 +1,13 @@
+{
+  "gmail": {
+    "mailbox": "team@example.test",
+    "subscription": "projects/workshop-demo/subscriptions/inbox-events"
+  },
+  "outlook": {
+    "mailbox": "team@example.test",
+    "subscription": "00000000-0000-4000-8000-000000000003",
+    "tenant": "00000000-0000-4000-8000-000000000001",
+    "resource_user": "00000000-0000-4000-8000-000000000002",
+    "client_state": "demo-client-state"
+  }
+}

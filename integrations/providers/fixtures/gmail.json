@@ -1,0 +1,64 @@
+{
+  "notification": {
+    "message": {
+      "data": "eyJlbWFpbEFkZHJlc3MiOiAidGVhbUBleGFtcGxlLnRlc3QiLCAiaGlzdG9yeUlkIjogMjAxfQ",
+      "messageId": "90001"
+    },
+    "subscription": "projects/workshop-demo/subscriptions/inbox-events"
+  },
+  "fetch_mailbox": "team@example.test",
+  "previous_history_id": "199",
+  "history_response": {
+    "history": [
+      {
+        "id": "201",
+        "messagesAdded": [
+          {
+            "message": {
+              "id": "18f042000001",
+              "threadId": "18f042000000"
+            }
+          }
+        ]
+      }
+    ],
+    "historyId": "201"
+  },
+  "fetched_messages": [
+    {
+      "id": "18f042000001",
+      "threadId": "18f042000000",
+      "labelIds": [
+        "INBOX",
+        "UNREAD"
+      ],
+      "payload": {
+        "mimeType": "multipart/alternative",
+        "headers": [
+          {
+            "name": "From",
+            "value": "專案窗口 <customer@example.test>"
+          },
+          {
+            "name": "Subject",
+            "value": "想確認專案進度"
+          }
+        ],
+        "parts": [
+          {
+            "mimeType": "text/plain",
+            "body": {
+              "data": "5oKo5aW977yM6KuL5ZWP55uu5YmN6YCy5bqm5aaC5L2V77yf"
+            }
+          },
+          {
+            "mimeType": "text/html",
+            "body": {
+              "data": "PHA-5oKo5aW977yM6KuL5ZWP55uu5YmN6YCy5bqm5aaC5L2V77yfPC9wPg"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
