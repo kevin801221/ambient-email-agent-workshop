@@ -6,6 +6,8 @@
 
 **開課入口**　[PowerPoint 簡報（38 頁，含講者備忘稿）](slides/ambient-email-agent-12h.pptx) · [投影版 PDF](slides/ambient-email-agent-12h.pdf) · [學員逐節講義](docs/workshop.md) · [講師手冊、三分鐘開場與評分規準](docs/instructor.md)
 
+**實務選修**　[Codex Gmail 每日分類與回覆草稿](integrations/codex-gmail/README.md) · [每日郵件 AI 助理補充簡報（45 頁）](slides/codex-claude-email-assistant.pptx) · [從改稿到 Evaluation 與版本改進](docs/evaluation-and-evolution.md)
+
 ## 先跑第一封信
 
 適合會用 Python 的 Agent 初學者。核心使用 Python 3.10 以上與內建的 SQLite。從 Repo 根目錄，在 macOS／Linux 終端機執行以下三行。可離線操作，無須帳號或 API key。
@@ -79,6 +81,8 @@ cp examples/followup.jsonl incoming/second-batch.jsonl
 | 我想執行真正的 LangGraph，關掉終端機再回來核准 | [LangGraph + LangChain 實驗](integrations/langgraph/README.md) |
 | 我想知道 Pub/Sub 和 Graph 的通知到底給了什麼資料 | [雙供應商轉接實驗](integrations/providers/README.md) |
 | 我想用自己的測試帳號，真的建草稿、讀草稿、寄給自己 | [選修測試信箱實驗](integrations/sandbox-mail/README.md) |
+| 我想從 Codex 直接定時分類 Gmail、儲存草稿並記錄改稿 | [Codex Gmail 選修](integrations/codex-gmail/README.md)、[排程提示](integrations/codex-gmail/scheduled-prompt.md) |
+| 我想把人工改稿轉成可重跑的測例與版本發布門檻 | [Evaluation 與改進](docs/evaluation-and-evolution.md)、[合成回饋匯出](examples/codex-gmail-feedback.synthetic.jsonl) |
 | 我想把這一套放進企業，知道 OAuth、續訂和漏信怎麼處理 | [Gmail／Outlook 介接手冊](docs/providers.md)、[企業架構與 SWOT](docs/architecture.md) |
 | 我想研究 Inbox Zero、Jev、LangMem、Deep Agents 等原始實作 | [九個參考專案與官方規格](docs/references.md) |
 
@@ -98,6 +102,7 @@ cp examples/followup.jsonl incoming/second-batch.jsonl
 python3 -m unittest discover -s tests -v
 python3 -m unittest discover -s integrations/providers -v
 python3 -m unittest discover -s integrations/sandbox-mail -v
+python3 -m unittest discover -s integrations/codex-gmail -v
 python3 -m ambient_email eval --cases examples/challenge-cases.jsonl
 ~~~
 

@@ -11,3 +11,6 @@ build/
 dist/
 .coverage
 .pytest_cache/
+
+# Local Gmail connector state (mailbox identity and draft feedback)
+/integrations/codex-gmail/data/
